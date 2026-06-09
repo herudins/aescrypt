@@ -90,14 +90,14 @@ func main(){
 		panic(err)
 	}
 
-	fmt.Println("Chippertext hex format:", aescrypt.BytesToHex(ciphertext))
+	fmt.Println("Chippertext hex format:", ciphertext)
 
 	plainText, err := aesC.Decrypt(ciphertext)
 	if err != nil {
 		panic(err)
 	}
 
-	fmt.Println("Plain Text:", string(plainText))
+	fmt.Println("Plain Text:", plainText)
 }
 ```
 
@@ -125,14 +125,14 @@ func main(){
 		panic(err)
 	}
 
-	fmt.Println("Chippertext hex format:", aescrypt.BytesToHex(ciphertext))
+	fmt.Println("Chippertext hex format:", ciphertext)
 
 	plainText, err := aesC.DecryptWithIV(iv, ciphertext)
 	if err != nil {
 		panic(err)
 	}
 
-	fmt.Println("Plain Text:", string(plainText))
+	fmt.Println("Plain Text:", plainText)
 }
 ```
 
